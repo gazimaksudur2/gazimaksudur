@@ -154,16 +154,27 @@
       ]
     },
     {
-      "id": "item-1795971211108",
-      "title": "Certification",
-      "issuer": "Issuer",
-      "platform": "Platform",
-      "date": "YYYY-MM",
-      "certificateUrl": "https://example.com/cert",
+      "id": "aws-ai-practitioner-aif-c01",
+      "title": "AWS Certified AI Practitioner",
+      "issuer": "Amazon Web Services (AWS)",
+      "platform": "AWS Certification",
+      "date": "2026-11",
+      "certificateUrl": "https://drive.google.com/file/d/1sYlrxUQ4JO64ryRolmv8RIiMRjfUU5kC/view?usp=sharing",
       "type": "pdf",
-      "description": "Description",
-      "verificationUrl": "https://example.com/verify",
-      "tags": []
+      "description": "Earned the AWS Certified AI Practitioner (AIF-C01) certification, validating foundational knowledge of artificial intelligence, machine learning, generative AI, foundation models, responsible AI, and AWS AI services and their practical use cases.",
+      "verificationUrl": "https://www.credly.com/badges/5b93fabd-761d-428f-9213-1d79cfd84eba/public_url",
+      "tags": [
+        "AWS",
+        "Amazon Web Services",
+        "AWS Certified AI Practitioner",
+        "AIF-C01",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Generative AI",
+        "Foundation Models",
+        "Cloud Computing",
+        "Responsible AI"
+      ]
     }
   ]
 }
